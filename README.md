@@ -16,7 +16,7 @@ I also build:
 - **Canary Protocol** — hash-chained integrity verification for AI pipelines
 - **Virgil OS** — NIST-aligned observability infrastructure
 - **Layer 0 Sovereign Survival** — narrative game applying Zero Trust principles to human decision-making
-- **ServicePath** — operational tooling for verifiable service-hour tracking
+- **ServicePath** — CYW operational framework for service accountability; serviceverified is the verification CLI
 
 Most implementation lives in private repositories under [Contruil-LLC](https://github.com/Contruil-LLC) during active patent prosecution.
 
@@ -43,6 +43,23 @@ Most implementation lives in private repositories under [Contruil-LLC](https://g
 I operate across two machines: a MacBook for fieldwork and a Mac Mini ("Sentinel") for orchestration, automation, and integrity infrastructure. Most of what I build runs through self-hosted n8n, cron-driven canary prompts, and SSH-bridged clipboard pipelines.
 
 I write, build, and prosecute IP simultaneously — by design. The framework is the work.
+
+---
+
+#### Active Technical Work
+
+**CYW Framework** — Multi-model AI orchestration architecture applying network infrastructure
+principles (VLAN segmentation, OSI-layer mapping, routing protocols) to AI pipeline design,
+reasoning audit, and attention management.
+
+- Provisional patent filed: USPTO 63/980,310 (February 2026)
+- Components: Canary Protocol (hash-chained integrity verification), Virgil OS
+  (NIST-aligned observability), ServicePath (CYW operational accountability framework)
+- Public reference: [Contruil-LLC/cyw-overview](https://github.com/Contruil-LLC/cyw-overview)
+- Implementation in private repositories under active patent prosecution
+
+**Stack:** TypeScript · Python · Shell · n8n · self-hosted infrastructure · SSH-bridged
+multi-machine orchestration (MacBook + Mac Mini "Sentinel")
 
 ---
 
